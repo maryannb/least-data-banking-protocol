@@ -9,8 +9,8 @@
 **Author:** Mary Ann Belarmino — [BelarminoAdvisory.com](https://belarminoadvisory.com)  
 **Version:** 1.0 — April 2026  
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — Attribution required on all uses and implementations  
-**Status:** Active — Open for implementation feedback and technical contributions
-
+**Status:** Active — Open for implementation feedback and technical contributions  
+**DOI:** [10.5281/zenodo.25775819](https://doi.org/10.5281/zenodo.25775819)
 ---
 
 ## The Problem
