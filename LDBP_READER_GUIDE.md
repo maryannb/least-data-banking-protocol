@@ -76,7 +76,7 @@ This repository contains the complete LDBP dossier — a set of coordinated arti
 
 ### 3. Product Requirements Document — `LDBP_PRD.docx`
 
-**What it is:** A FAANG-caliber PRD defining the complete product requirements for implementing LDBP — functional requirements, non-functional requirements, use cases, architecture, fraud detection design, regulatory mapping, and success metrics. Written for engineering teams, product managers, and technical program managers at implementing institutions.
+**What it is:** A PRD defining the complete product requirements for implementing LDBP — functional requirements, non-functional requirements, use cases, architecture, fraud detection design, regulatory mapping, and success metrics. Written for engineering teams, product managers, and technical program managers at implementing institutions.
 
 **Read this if you are:**
 - An engineering team planning an LDBP implementation
